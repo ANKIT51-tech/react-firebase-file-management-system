@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://react-firebase-file-management-syst.vercel.app/sitemap.xml
